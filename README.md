@@ -1,18 +1,18 @@
 <div align="center">
 
-# Nezur-v3 4.5.7
+# Trigon-v2 3.8.5
 
-**Roblox executor untuk Windows 10/11 — Level 8 · UNC 100% · HWID lock**
+**Roblox executor untuk Windows 10/11 — sUNC 98% · Anti-ban · Level 8**
 
 ![platform](https://img.shields.io/badge/platform-Windows%2010%2F11-2f81f7?style=flat-square)
 ![status](https://img.shields.io/badge/status-working-2ea043?style=flat-square)
-![build](https://img.shields.io/badge/build-4.5.7-8957e5?style=flat-square)
+![build](https://img.shields.io/badge/build-3.8.5-8957e5?style=flat-square)
 
 </div>
 
 ## About
 
-Nezur-v3 adalah executor ringan dengan injeksi cepat lewat named pipe, dukungan Luau penuh,
+Trigon-v2 adalah executor ringan dengan injeksi cepat lewat named pipe, dukungan Luau penuh,
 dan auto-attach ke `RobloxPlayerBeta.exe` saat game dibuka. Cocok untuk script harian,
 tidak perlu injector tambahan.
 
@@ -28,9 +28,9 @@ tidak perlu injector tambahan.
 
 ## Install
 
-1. Download **Nezur-v3-4.5.7.zip** di [Releases](../../releases/latest)
+1. Download **Trigon-v2-3.8.5.zip** di [Releases](../../releases/latest)
 2. Ekstrak ke folder permanen (jangan di `Downloads`, jangan di `Temp`)
-3. Jalankan `Nezur-v3.exe` sebagai Administrator
+3. Jalankan `Trigon-v2.exe` sebagai Administrator
 4. Buka Roblox, tunggu tulisan *Attached*, lalu tekan `Insert` untuk menu
 
 > Sudah termasuk `.NET 6 runtime`. Kalau SmartScreen muncul: **More info → Run anyway**.
@@ -39,13 +39,13 @@ tidak perlu injector tambahan.
 
 ```lua
 -- contoh: ambil semua script hub
-loadstring(game:HttpGet("https://raw.githubusercontent.com/carlosbh90/Nezur-v3/main/scripts/hub.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/carlosbh90/Trigon-v2/main/scripts/hub.lua"))()
 ```
 
 ## Struktur
 
 ```
-Nezur-v3.exe         main binary
+Trigon-v2.exe         main binary
 autoexec/          script yang jalan otomatis
 scripts/           contoh script
 docs/              daftar script & FAQ
